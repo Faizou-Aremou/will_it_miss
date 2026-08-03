@@ -7,7 +7,8 @@
     "dev": "parcel serve src/index.html",
     "tidy-code": "prettier --write ./src/index.html",
     "build": "npm run test && parcel build src/index.html --experimental-scope-hoisting",
-    "test": "node tests/*.js"
+    "test": "jest",
+    "test:integration": "node tests/*.js"
   },
   "browserslist": [
     "last 1 Chrome versions"
@@ -22,9 +23,17 @@
     "react-dom": "^16.13.1"
   },
   "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "@babel/preset-env": "^7.24.0",
+    "@babel/preset-react": "^7.23.3",
+    "@testing-library/jest-dom": "^6.4.2",
+    "@testing-library/react": "^12.1.5",
     "axios": "^0.19.2",
+    "babel-jest": "^29.7.0",
     "eslint": "^6.8.0",
     "eslint-plugin-react": "^7.18.3",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
     "parcel-bundler": "^1.12.4",
     "postcss-preset-env": "^6.7.0",
     "prettier": "^2.0.2"
